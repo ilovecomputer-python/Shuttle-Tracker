@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shuttle ITB Jatinangor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0A0F1C;
+  color: white;
+  padding: 40px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 30px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0098DB;
+  ;
+}
+
+.button {
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg,#00F5FF,#7B61FF);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Halte Section */
+.location-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #7B61FF;
+  margin-bottom: 10px;
+}
+
+.halte-name {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.eta {
+  font-size: 18px;
+  color:#0098DB;
+  
+}
+
+
+.map {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #aaa;
+  position: relative;
+}
+
+/* Analytics */
+.analytics {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+}
+
+.stat h2 {
+  font-size: 28px;
+  color: #00F5FF;
+}
+
+.stat p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Feedback */
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: black
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <div class="glass header">
+    <div class="logo">Sistem Informasi Shuttle Jatinangor</div>
+    <button class="button">Tombol Bantuan</button>
+  </div>
+
+  <!-- Halte Info -->
+  <div class="glass">
+    <div class="location-label">LOKASI TERDETEKSI</div>
+    <div class="halte-name">Halte GKU 2</div>
+    <div class="eta">Shuttle tiba dalam 4 menit</div>
+  </div>
+
+  <!-- Live Map -->
+  <div class="glass map">
+    <img src="image/tracking.jpg" alt="Live Tracking Map" style="width:100%; height:100%; object-fit:contain; border-radius: 20px;">
+    
+  </div>
+
+  <!-- Analytics -->
+  <div class="analytics">
+    <div class="glass stat">
+      <h2>200</h2>
+      <p>Pengguna aktif hari ini</p>
+    </div>
+    <div class="glass stat">
+      <h2>5.2 Menit</h2>
+      <p>Rata-rata Waktu Tunggu</p>
+    </div>
+    <div class="glass stat">
+      <h2>4</h2>
+      <p>Komplain bulanan</p>
+    </div>
+  </div>
+
+  <!-- Feedback -->
+  <div class="glass feedback">
+    <h3>Feedback pengguna</h3>
+    <form>
+      <select>
+        <option>Kedatangan Shuttle</option>
+        <option>Kebersihan Armada</option>
+        <option>Keramahan Sopir</option>
+      </select>
+      <textarea rows="3" placeholder="Laporkan masalah anda"></textarea>
+      <button class="button">Kirim Feedback</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>
